@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portada e Índice | PULSO ENERGÉTICO & QUÍMICA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-mini" href="PaginaPrincipal.html">
+        <span class="brand-pill">REVISTA CIENTÍFICA</span>
+        <span>PULSO ENERGÉTICO &amp; QUÍMICA</span>
+      </a>
+
+      <nav class="tabs-nav" aria-label="Secciones de la revista">
+        <a class="tab-link active" href="PaginaPrincipal.html">Portada e Índice</a>
+        <a class="tab-link" href="Pagina1.html">Termodinámica y Energía</a>
+        <a class="tab-link" href="Pagina2.html">Electromagnetismo y Cargas</a>
+        <a class="tab-link" href="Pagina3.html">Sabías que...</a>
+        <a class="tab-link" href="Pagina4.html">Biografías</a>
+        <a class="tab-link" href="Pagina5.html">Premio Nobel 2026</a>
+        <a class="tab-link" href="Pagina6.html">Entrevista</a>
+        <a class="tab-link" href="Pagina7.html">Foro de Ciencias</a>
+        <a class="tab-link" href="Pagina8.html">Festival DGETI 2026</a>
+        <a class="tab-link" href="Pagina9.html">Juego y Anuncio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="breadcrumb-bar">
+      <div class="breadcrumb-path">Inicio &gt; <strong>Portada e Índice</strong> — La energía en los procesos de la vida diaria</div>
+      <div class="search-mini">
+        <input id="quickSearchInput" type="text" placeholder="Buscar tema o sección..." aria-label="Buscar tema o sección" />
+        <button id="quickSearchBtn" type="button">Buscar</button>
+      </div>
+    </div>
+
+    <div id="searchResultBox" class="search-result-box"></div>
+
+    <section class="featured-carousel" aria-label="Portadas y temas destacados">
+      <div class="carousel-slide active">
+        <div class="slide-visual">
+          <img src="img/portada-energia-quimica.jpg" alt="Energía, reacciones químicas y procesos físicos en la vida diaria" onerror="this.style.display='none';" />
+          <div class="slide-visual-overlay">
+            <span>EDICIÓN ESPECIAL • 2026</span>
+            <strong>La energía en los procesos de la vida diaria</strong>
+          </div>
+        </div>
+        <div class="slide-content">
+          <div class="slide-kicker">Portada Principal • Física, Química y Laboratorio</div>
+          <h2>Cómo se transforma la energía en cada proceso cotidiano</h2>
+          <p>Desde las reacciones exotérmicas y el intercambio de entalpía hasta las leyes de Newton, la termodinámica y el electromagnetismo: una revista diseñada para consultar tema por tema con claridad y profundidad.</p>
+          <div class="slide-actions">
+            <a class="btn-main" href="Pagina1.html">Leer Termodinámica y Energía</a>
+            <a class="btn-sec" href="Pagina2.html">Leer Electromagnetismo y Cargas</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-slide">
+        <div class="slide-visual" style="background: linear-gradient(135deg, #0f766e, #1d4ed8);">
+          <img src="img/slide-nobel-2026.jpg" alt="Premio Nobel 2026 en Física y Química" onerror="this.style.display='none';" />
+          <div class="slide-visual-overlay">
+            <span>CIENCIA GLOBAL • 2026</span>
+            <strong>Premio Nobel de Física y Química 2026</strong>
+          </div>
+        </div>
+        <div class="slide-content">
+          <div class="slide-kicker">Especial Internacional • Premio Nobel 2026</div>
+          <h2>Avances premiados en Física y Química en 2026</h2>
+          <p>Consulta las biografías, descubrimientos, moléculas, materiales o fenómenos galardonados en Física y Química durante 2026, junto con perfiles históricos clave en Biografías.</p>
+          <div class="slide-actions">
+            <a class="btn-main" href="Pagina5.html">Ir a Premio Nobel 2026</a>
+            <a class="btn-sec" href="Pagina4.html">Ver Biografías</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-slide">
+        <div class="slide-visual" style="background: linear-gradient(135deg, #6d28d9, #be123c);">
+          <img src="img/slide-comunidad-cbtis142.jpg" alt="Foro de Ciencias CBTis 142 y Festival Académico DGETI" onerror="this.style.display='none';" />
+          <div class="slide-visual-overlay">
+            <span>COMUNIDAD ESTUDIANTIL • CBTIS 142</span>
+            <strong>Foro de Ciencias y Festival Académico DGETI 2026</strong>
+          </div>
+        </div>
+        <div class="slide-content">
+          <div class="slide-kicker">Orgullo Académico • CBTis No. 142</div>
+          <h2>Ciencia en acción en el CBTis No. 142</h2>
+          <p>Crónica de la Semana Nacional de Ciencia y Tecnología (22 y 23 de octubre en la sala audiovisual), ganadores de DGETI en fases local y de zona, entrevista científica y juego interactivo.</p>
+          <div class="slide-actions">
+            <a class="btn-main" href="Pagina7.html">Ver Foro de Ciencias</a>
+            <a class="btn-sec" href="Pagina9.html">Ir a Juego y Anuncio</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button id="prevSlide" class="c-arrow" type="button" aria-label="Diapositiva anterior">‹</button>
+        <div class="c-dots">
+          <button class="c-dot active" type="button" aria-label="Slide 1"></button>
+          <button class="c-dot" type="button" aria-label="Slide 2"></button>
+          <button class="c-dot" type="button" aria-label="Slide 3"></button>
+        </div>
+        <button id="nextSlide" class="c-arrow" type="button" aria-label="Siguiente diapositiva">›</button>
+      </div>
+    </section>
+
+    <section class="panel-card">
+      <div class="section-heading-row">
+        <h2>Datos de la Publicación, Equipo y Asignatura</h2>
+        <span class="badge-tag tag-rose">Periodicidad: Mensual • No. 03</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="info-box">
+          <h3>Información Académica y del Equipo</h3>
+          <ul class="clean-list">
+            <li><strong>Nombre original de la revista:</strong> Pulso Energético &amp; Química Cotidiana</li>
+            <li><strong>Docente:</strong> Mtra. Liliana Quintana Zaragoza</li>
+            <li><strong>Asignatura:</strong> Física (con enfoque energético y físico-químico)</li>
+            <li><strong>Plantel:</strong> Centro de Bachillerato Tecnológico Industrial y de Servicios No. 142 (CBTis 142)</li>
+            <li><strong>Grado, grupo y especialidad:</strong> 5A Programacion</li>
+            <li><strong>Periodicidad y fecha:</strong> Mensual — Edición Noviembre 2026 (Tercer Parcial)</li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <h3>Roles del Equipo (Editor, Redactor, Diseñador)</h3>
+          <ul class="clean-list">
+            <li><strong>Integrante 1 (Editor / Coordinación):</strong> Omar Gonzalez Figueroa</li>
+            <li><strong>Integrante 2 (Redacción científica):</strong> Oscar Bernardo Cruz</li>
+            <li><strong>Integrante 3 (Diseño e interfaz web):</strong> Michell Lara Cruz</li>
+            <li><strong>Integrante 4 (Investigación y datos, Actividades y revisión):</strong> Yerik Atzel Gonzalez Torres</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-card">
+      <div class="section-heading-row">
+        <h2>Índice General de la Revista</h2>
+        <span class="badge-tag tag-blue">Páginas Numeradas • 10 Secciones</span>
+      </div>
+
+      <div class="index-grid">
+        <a class="index-card-link" href="PaginaPrincipal.html"><small>PÁGINA 1</small><strong>Portada e Índice</strong><span>Créditos, equipo y navegación</span></a>
+        <a class="index-card-link" href="Pagina1.html"><small>PÁGINA 2</small><strong>Termodinámica y Energía</strong><span>Artículo 1: Calor, entalpía y enlaces</span></a>
+        <a class="index-card-link" href="Pagina2.html"><small>PÁGINA 3</small><strong>Electromagnetismo y Cargas</strong><span>Artículo 2: Iones, Ohm y espectro</span></a>
+        <a class="index-card-link" href="Pagina3.html"><small>PÁGINA 4</small><strong>Sabías que...</strong><span>2 datos curiosos a profundidad</span></a>
+        <a class="index-card-link" href="Pagina4.html"><small>PÁGINA 5</small><strong>Biografías Científicas</strong><span>2 figuras clave de la ciencia</span></a>
+        <a class="index-card-link" href="Pagina5.html"><small>PÁGINA 6</small><strong>Premio Nobel 2026</strong><span>Galardonados en Física y Química</span></a>
+        <a class="index-card-link" href="Pagina6.html"><small>PÁGINA 7</small><strong>Entrevista Científica</strong><span>Experiencia y diálogo con la ciencia</span></a>
+        <a class="index-card-link" href="Pagina7.html"><small>PÁGINA 8</small><strong>Foro de Ciencias CBTis 142</strong><span>Semana Nacional de CyT 2026</span></a>
+        <a class="index-card-link" href="Pagina8.html"><small>PÁGINA 9</small><strong>Festival Académico DGETI</strong><span>Ganadores locales y de zona 2026</span></a>
+        <a class="index-card-link" href="Pagina9.html"><small>PÁGINA 10</small><strong>Juego y Anuncio</strong><span>Sopa de letras y publicidad</span></a>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Página 1 • Portada e Índice</span>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

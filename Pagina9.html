@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego y Anuncio | PULSO ENERGÉTICO & QUÍMICA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-mini" href="PaginaPrincipal.html">
+        <span class="brand-pill">REVISTA CIENTÍFICA</span>
+        <span>PULSO ENERGÉTICO &amp; QUÍMICA</span>
+      </a>
+
+      <nav class="tabs-nav" aria-label="Secciones de la revista">
+        <a class="tab-link" href="PaginaPrincipal.html">Portada e Índice</a>
+        <a class="tab-link" href="Pagina1.html">Termodinámica y Energía</a>
+        <a class="tab-link" href="Pagina2.html">Electromagnetismo y Cargas</a>
+        <a class="tab-link" href="Pagina3.html">Sabías que...</a>
+        <a class="tab-link" href="Pagina4.html">Biografías</a>
+        <a class="tab-link" href="Pagina5.html">Premio Nobel 2026</a>
+        <a class="tab-link" href="Pagina6.html">Entrevista</a>
+        <a class="tab-link" href="Pagina7.html">Foro de Ciencias</a>
+        <a class="tab-link" href="Pagina8.html">Festival DGETI 2026</a>
+        <a class="tab-link active" href="Pagina9.html">Juego y Anuncio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="breadcrumb-bar">
+      <div class="breadcrumb-path">Inicio &gt; <strong>Juego y Anuncio</strong> &gt; Sopa de Letras Difícil, Crucigrama Científico y Anuncio</div>
+      <a class="btn-mini" href="PaginaPrincipal.html">Volver a Portada ↑</a>
+    </div>
+
+    <section class="panel-card">
+      <div class="section-heading-row">
+        <h2>Zona Interactiva: Elige tu Reto de Física y Química</h2>
+        <span class="badge-tag tag-amber">2 Modos Disponibles</span>
+      </div>
+
+      <div class="mode-switcher" role="tablist" aria-label="Seleccionar modo de juego">
+        <button id="modeWordSearchBtn" class="mode-btn active" type="button" role="tab" aria-selected="true">
+          Sopa de Letras Difícil (14×14)
+        </button>
+        <button id="modeCrosswordBtn" class="mode-btn" type="button" role="tab" aria-selected="false">
+          Crucigrama Científico
+        </button>
+      </div>
+
+      <!-- MODO 1: SOPA DE LETRAS DIFÍCIL -->
+      <div id="panelWordSearch" class="game-mode-panel active">
+        <div class="game-layout">
+          <div>
+            <div class="game-meta-bar">
+              <span id="wsCounter" class="badge-tag tag-blue">Encontradas: 0 / 8</span>
+              <span class="game-tip">Arrastra o haz clic en inicio y fin (incluye diagonales y reversas).</span>
+            </div>
+            <div id="wordSearchGrid" class="ws-grid-14" aria-label="Sopa de letras difícil"></div>
+            <div class="game-actions">
+              <button id="wsHintBtn" class="btn-sec" type="button">Pista de palabra</button>
+              <button id="wsResetBtn" class="btn-primary" type="button">Reiniciar Sopa</button>
+            </div>
+            <p id="wsStatus" class="game-status"></p>
+          </div>
+
+          <aside class="info-box">
+            <h3>Palabras a encontrar</h3>
+            <p class="aside-sub">Conceptos de física, química y ciencia moderna:</p>
+            <ul id="wsWordsList" class="clean-list ws-words"></ul>
+          </aside>
+        </div>
+      </div>
+
+      <!-- MODO 2: CRUCIGRAMA -->
+      <div id="panelCrossword" class="game-mode-panel">
+        <div class="crossword-layout">
+          <div>
+            <div class="game-meta-bar">
+              <span id="cwScore" class="badge-tag tag-teal">Palabras correctas: 0 / 6</span>
+              <span class="game-tip">Escribe una letra por casilla (sin acentos).</span>
+            </div>
+            <div id="crosswordBoard" class="cw-board" aria-label="Tablero de crucigrama"></div>
+            <div class="game-actions">
+              <button id="cwCheckBtn" class="btn-primary" type="button">Comprobar Crucigrama</button>
+              <button id="cwRevealBtn" class="btn-sec" type="button">Revelar una palabra</button>
+              <button id="cwResetBtn" class="btn-sec" type="button">Limpiar casillas</button>
+            </div>
+            <p id="cwStatus" class="game-status"></p>
+          </div>
+
+          <aside class="info-box cw-clues">
+            <h3>Pistas del Crucigrama</h3>
+            <div class="cw-clue-group">
+              <h4>Horizontales</h4>
+              <ol>
+                <li><strong>1H:</strong> Destello azul emitido cuando una partícula cargada supera la velocidad de la luz en un medio como el hielo.</li>
+                <li><strong>2H:</strong> Magnitud termodinámica asociada al grado de desorden o dispersión energética de un sistema.</li>
+                <li><strong>3H:</strong> Propiedad de una molécula que no es superponible con su imagen especular.</li>
+              </ol>
+            </div>
+            <div class="cw-clue-group">
+              <h4>Verticales</h4>
+              <ol>
+                <li><strong>1V:</strong> Partícula subatómica neutra y muy ligera; unas 100 billones atraviesan nuestro cuerpo cada segundo.</li>
+                <li><strong>2V:</strong> Fenómeno por el cual un campo magnético variable induce una corriente eléctrica.</li>
+                <li><strong>3V:</strong> Aceleración de una reacción química provocada por un producto de la misma reacción.</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-card">
+      <div class="section-heading-row">
+        <h2>Anuncio Destacado de la Edición</h2>
+        <span class="badge-tag tag-rose">Divulgación y Laboratorio</span>
+      </div>
+
+      <div class="ad-box">
+        <div class="ad-badge">EDICIÓN ESPECIAL • CBTIS NO. 142</div>
+        <h3>Laboratorio Abierto de Ciencias, Energía y Química Aplicada</h3>
+        <p>
+          Explora cómo la termodinámica, el electromagnetismo, la síntesis química y la astronomía de altas energías transforman nuestra comprensión del universo y la tecnología cotidiana.
+        </p>
+        <button id="adActionBtn" class="btn-primary" type="button">Descubrir más sobre esta edición</button>
+        <p id="adFeedback" class="ad-feedback"></p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Página 10 • Retos Interactivos y Anuncio</span>
+      <span>Pulso Energético &amp; Química</span>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/actividades.js"></script>
+</body>
+</html>
